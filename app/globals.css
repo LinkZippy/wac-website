@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --green-primary: #1db87e;
+  --green-dark: #158f5f;
+  --green-light: #e8fbf3;
+  --blue-primary: #7fccd4;
+  --blue-dark: #5bb8c4;
+  --blue-light: #eaf7f9;
+  --white: #ffffff;
+  --off-white: #f8fffe;
+  --text-dark: #1a2e2a;
+  --text-body: #3d5450;
+  --text-muted: #7a9b97;
+  --border: #d0eeea;
+}
+
+@theme inline {
+  --color-green-primary: var(--green-primary);
+  --color-green-dark: var(--green-dark);
+  --color-green-light: var(--green-light);
+  --color-blue-primary: var(--blue-primary);
+  --color-blue-dark: var(--blue-dark);
+  --color-blue-light: var(--blue-light);
+  --color-off-white: var(--off-white);
+  --color-text-dark: var(--text-dark);
+  --color-text-body: var(--text-body);
+  --color-text-muted: var(--text-muted);
+  --color-wac-border: var(--border);
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  background-color: #ffffff;
+  color: var(--text-dark);
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Tighter optical tracking on the big display type. */
+h1,
+h2,
+h3 {
+  letter-spacing: -0.025em;
+}
+
+::selection {
+  background-color: var(--green-light);
+  color: var(--green-dark);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
