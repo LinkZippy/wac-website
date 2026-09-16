@@ -13,7 +13,7 @@ interface MapProps {
   lineColor?: string;
 }
 
-export default function WorldMap({ dots = [], lineColor = "#1DB87E" }: MapProps) {
+export default function WorldMap({ dots = [], lineColor = "#1A2E2A" }: MapProps) {
   const svgRef = useRef<SVGSVGElement>(null);
   const { theme } = useTheme();
 
@@ -21,7 +21,7 @@ export default function WorldMap({ dots = [], lineColor = "#1DB87E" }: MapProps)
     const map = new DottedMap({ height: 100, grid: "diagonal" });
     return map.getSVG({
       radius: 0.22,
-      color: theme === "dark" ? "#FFFFFF40" : "#1DB87E30",
+      color: theme === "dark" ? "#FFFFFF40" : "#1A2E2A30",
       shape: "circle",
       backgroundColor: theme === "dark" ? "black" : "#E8FBF3",
     });
